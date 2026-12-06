@@ -10,6 +10,7 @@ OUT=ROOT/'preview'
 PARTS=OUT/'parts'
 PARTS.mkdir(parents=True,exist_ok=True)
 clips=[
+('S00_radio_static.mp3','Радиопомехи и настройка волны',4.2),
 ('S01_bells_tiny.mp3','Маленькие бубенцы',3.3),
 ('S02_bell_single.mp3','Один звон колокольчика',1.1),
 ('S03_fanfare.mp3','Короткие фанфары',4.4),
