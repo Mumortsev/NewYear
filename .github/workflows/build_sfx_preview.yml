@@ -33,5 +33,6 @@ jobs:
             echo "Preview unchanged"
           else
             git commit -m "Publish real SFX listening preview and timecodes"
+            git pull --rebase origin main
             git push
           fi
