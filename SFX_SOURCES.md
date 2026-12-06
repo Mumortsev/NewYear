@@ -1,11 +1,11 @@
 # Источники и лицензии звуковых эффектов
 
-Подобраны готовые звуковые записи (не процедурная имитация). Источник копий: публичный репозиторий [mayerwin/christmas-soundboard](https://github.com/mayerwin/christmas-soundboard); первоначальные авторы и лицензии указаны ниже. У всех 18 файлов есть отдельная страница первоисточника.
+Подобраны готовые звуковые записи (не процедурная имитация). Источник копий: публичный репозиторий [mayerwin/christmas-soundboard](https://github.com/mayerwin/christmas-soundboard); первоначальные авторы и лицензии указаны ниже. У всех 19 файлов есть отдельная страница первоисточника.
 
 **Важно:** запись `S18_children_clap.mp3` использует лицензию **CC BY 4.0**, которая требует указать автора и ссылку на лицензию и отметить изменения. Остальные перечисленные файлы имеют **CC0 1.0**.
 
 | Файл в NewYear | Название исходника | Автор | Лицензия | Первоисточник |
-|---|---|---|---|---|
+|---|---|---|---|---|\n| S00_radio_static.mp3 | Radio static 2 | Jace | CC0 1.0 | [Freesound](https://freesound.org/people/Jace/sounds/17804/) |
 | S01_bells_tiny.mp3 | Tiny bells jingling | Reitanna | CC0 1.0 (public domain dedication) | [Freesound](https://freesound.org/people/Reitanna/sounds/323731/) |
 | S02_bell_single.mp3 | Small bell, single ping | steffcaffrey | CC0 1.0 (public domain dedication) | [Freesound](https://freesound.org/people/steffcaffrey/sounds/452379/) |
 | S03_fanfare.mp3 | Ta-da fanfare | jimhancock | CC0 1.0 (public domain dedication) | [Freesound](https://freesound.org/people/jimhancock/sounds/256128/) |
@@ -30,4 +30,4 @@
 
 Звуковой монтаж: склеиваются только фрагменты реальных исходников; в превью нет синтезированных шумов.
 
-Пока не заполнены позиция «настройка радиоприёмника» и самостоятельный звук «чемодан на колёсах»: их нельзя подменять случайным шумом, нужны отдельные проверенные записи.
+Пока не заполнен самостоятельный звук «чемодан на колёсах»: его нельзя подменять случайным шумом, нужна отдельная проверенная запись.
