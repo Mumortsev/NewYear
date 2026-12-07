@@ -1,14 +1,15 @@
 {
   "source_blob": "6b0256b7ef70be17ab6b5e96f24ec9fb073480a3",
   "total_replies": 135,
-  "ready_wav": 113,
+  "ready_wav": 115,
   "statuses": {
-    "ready": 112,
-    "accepted": 2,
+    "ready": 114,
     "reused": 1,
-    "pending": 20
+    "accepted": 3,
+    "post_uncertain": 1,
+    "pending": 16
   },
-  "api_reported_new_cost_rub": "179.460",
+  "api_reported_new_cost_rub": "188.070",
   "new_budget_rub": "250",
   "progress": [
     {
@@ -1359,8 +1360,13 @@
       "id": "R113",
       "role": "NAR",
       "path": "voices/NAR/R113_NAR.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "2.025"
+      "state": "ready",
+      "api_reported_cost_rub": "2.025",
+      "wav": {
+        "seconds": 12.04,
+        "clipping_samples": 2,
+        "sha256": "a858f494ee1ef69cfa5fe00de5b3562f55b5209c8fdd68e295ad5c4beb3e1bea"
+      }
     },
     {
       "id": "R114",
@@ -1378,32 +1384,40 @@
       "id": "R115",
       "role": "SN",
       "path": "voices/SN/R115_SN.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "0.915"
+      "state": "ready",
+      "api_reported_cost_rub": "0.915",
+      "wav": {
+        "seconds": 5.28,
+        "clipping_samples": 0,
+        "sha256": "c00738b49c8537d4abf9621f5982bf36194303f0a5433be6d0791680c085e12a"
+      }
     },
     {
       "id": "R116",
       "role": "NY",
       "path": "voices/NY/R116_NY.wav",
-      "state": "pending"
+      "state": "accepted",
+      "api_reported_cost_rub": "3.72"
     },
     {
       "id": "R117",
       "role": "TR",
       "path": "voices/TR/R117_TR.wav",
-      "state": "pending"
+      "state": "accepted",
+      "api_reported_cost_rub": "2.295"
     },
     {
       "id": "R118",
       "role": "NY",
       "path": "voices/NY/R118_NY.wav",
-      "state": "pending"
+      "state": "accepted",
+      "api_reported_cost_rub": "2.595"
     },
     {
       "id": "R119",
       "role": "TR",
       "path": "voices/TR/R119_TR.wav",
-      "state": "pending"
+      "state": "post_uncertain"
     },
     {
       "id": "R120",
@@ -1501,8 +1515,5 @@
       "path": "voices/NAR/R135_NAR.wav",
       "state": "pending"
     }
-  ],
-  "run_state": "paused_by_owner",
-  "paused_at_utc": "2026-12-07T14:47:20.531515+00:00",
-  "resume_note": "Check existing accepted tasks before new synthesis. Keep R114 and all ready WAV unchanged."
+  ]
 }
