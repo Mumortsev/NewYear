@@ -1,10 +1,10 @@
 {
   "source_blob": "6b0256b7ef70be17ab6b5e96f24ec9fb073480a3",
   "total_replies": 135,
-  "ready_wav": 32,
+  "ready_wav": 34,
   "statuses": {
-    "ready": 31,
-    "accepted": 14,
+    "ready": 33,
+    "accepted": 12,
     "post_uncertain": 1,
     "pending": 88,
     "reused": 1
@@ -388,15 +388,25 @@
       "id": "R032",
       "role": "SN",
       "path": "voices/SN/R032_SN.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "0.855"
+      "state": "ready",
+      "api_reported_cost_rub": "0.855",
+      "wav": {
+        "seconds": 6.32,
+        "clipping_samples": 3,
+        "sha256": "312d0c8b41d8d102d86009acac304eb595c741efa26af92c3f3503de1d52951e"
+      }
     },
     {
       "id": "R033",
       "role": "MT",
       "path": "voices/MT/R033_MT.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "1.545"
+      "state": "ready",
+      "api_reported_cost_rub": "1.545",
+      "wav": {
+        "seconds": 8.4,
+        "clipping_samples": 0,
+        "sha256": "c7bd498557831b9a1579502e22a68ed9c6c25ad407c8dadcfc02050b832c9f7d"
+      }
     },
     {
       "id": "R034",
@@ -1029,8 +1039,5 @@
       "path": "voices/NAR/R135_NAR.wav",
       "state": "pending"
     }
-  ],
-  "run_state": "paused_by_owner",
-  "paused_at_utc": "2026-12-07T12:58:43.593992+00:00",
-  "resume_note": "Check existing accepted tasks before new synthesis. Keep R114 and all ready WAV unchanged."
+  ]
 }
