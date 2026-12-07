@@ -1,15 +1,14 @@
 {
   "source_blob": "6b0256b7ef70be17ab6b5e96f24ec9fb073480a3",
   "total_replies": 135,
-  "ready_wav": 115,
+  "ready_wav": 120,
   "statuses": {
-    "ready": 114,
+    "ready": 119,
     "reused": 1,
-    "accepted": 3,
-    "post_uncertain": 1,
-    "pending": 16
+    "accepted": 1,
+    "pending": 14
   },
-  "api_reported_new_cost_rub": "188.070",
+  "api_reported_new_cost_rub": "195.075",
   "new_budget_rub": "250",
   "progress": [
     {
@@ -1396,40 +1395,68 @@
       "id": "R116",
       "role": "NY",
       "path": "voices/NY/R116_NY.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "3.72"
+      "state": "ready",
+      "api_reported_cost_rub": "3.72",
+      "wav": {
+        "seconds": 12.0,
+        "clipping_samples": 0,
+        "sha256": "80bf6e4080f4c7f9ac7ec783eb88555c8e826ccb84890f523b9a686b08696a78"
+      }
     },
     {
       "id": "R117",
       "role": "TR",
       "path": "voices/TR/R117_TR.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "2.295"
+      "state": "ready",
+      "api_reported_cost_rub": "2.295",
+      "wav": {
+        "seconds": 13.44,
+        "clipping_samples": 0,
+        "sha256": "2ffd34f0e0207dc6303a49fc3ba2cb18d110bad37f63c8ab75674c728a842c84"
+      }
     },
     {
       "id": "R118",
       "role": "NY",
       "path": "voices/NY/R118_NY.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "2.595"
+      "state": "ready",
+      "api_reported_cost_rub": "2.595",
+      "wav": {
+        "seconds": 4.48,
+        "clipping_samples": 0,
+        "sha256": "f440922390d51e4a82cb23ba255bd54447ab0d87fb0f5399fe69e13ced56d80b"
+      }
     },
     {
       "id": "R119",
       "role": "TR",
       "path": "voices/TR/R119_TR.wav",
-      "state": "post_uncertain"
+      "state": "ready",
+      "api_reported_cost_rub": "1.5",
+      "wav": {
+        "seconds": 9.96,
+        "clipping_samples": 0,
+        "sha256": "23f172d6018470051e60c83e6a3f6e7ea704064d8f5e22e332269bb6ee8e9ffb"
+      }
     },
     {
       "id": "R120",
       "role": "SN",
       "path": "voices/SN/R120_SN.wav",
-      "state": "pending"
+      "state": "ready",
+      "api_reported_cost_rub": "2.58",
+      "wav": {
+        "seconds": 13.64,
+        "clipping_samples": 0,
+        "sha256": "93cba2b90317d25266bb7b9bcb25093f2392cb5c332973b391ae72abeca8f3f8"
+      }
     },
     {
       "id": "R121",
       "role": "NY",
       "path": "voices/NY/R121_NY.wav",
-      "state": "pending"
+      "state": "accepted",
+      "api_reported_cost_rub": "2.925"
     },
     {
       "id": "R122",
