@@ -1,14 +1,14 @@
 {
   "source_blob": "6b0256b7ef70be17ab6b5e96f24ec9fb073480a3",
   "total_replies": 135,
-  "ready_wav": 65,
+  "ready_wav": 69,
   "statuses": {
-    "ready": 64,
+    "ready": 68,
     "accepted": 3,
-    "pending": 67,
+    "pending": 63,
     "reused": 1
   },
-  "api_reported_new_cost_rub": "106.125",
+  "api_reported_new_cost_rub": "109.875",
   "new_budget_rub": "250",
   "progress": [
     {
@@ -783,46 +783,70 @@
       "id": "R065",
       "role": "BR",
       "path": "voices/BR/R065_BR.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "1.455"
+      "state": "ready",
+      "api_reported_cost_rub": "1.455",
+      "wav": {
+        "seconds": 8.8,
+        "clipping_samples": 4,
+        "sha256": "2fe6a3583020eb23414117f23c878574447032a34ee46d2921a10a556da0e6da"
+      }
     },
     {
       "id": "R066",
       "role": "NAR",
       "path": "voices/NAR/R066_NAR.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "0.39"
+      "state": "ready",
+      "api_reported_cost_rub": "0.39",
+      "wav": {
+        "seconds": 1.24,
+        "clipping_samples": 0,
+        "sha256": "d7f3fe9fd1a888a6749219c2ab233b042d64481076da050c418448f5db11164d"
+      }
     },
     {
       "id": "R067",
       "role": "NAR",
       "path": "voices/NAR/R067_NAR.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "0.09"
+      "state": "ready",
+      "api_reported_cost_rub": "0.09",
+      "wav": {
+        "seconds": 1.12,
+        "clipping_samples": 0,
+        "sha256": "8d427a924947f7f1d8a1af6b90b0feb9118caec4dad21fe9c859b9c94e311775"
+      }
     },
     {
       "id": "R068",
       "role": "NAR",
       "path": "voices/NAR/R068_NAR.wav",
-      "state": "pending"
+      "state": "ready",
+      "api_reported_cost_rub": "0.09",
+      "wav": {
+        "seconds": 1.2,
+        "clipping_samples": 0,
+        "sha256": "4e1e4bc161e2e794b2c94d2b11dd0d62d88581eb86028439a6c896d8b696950f"
+      }
     },
     {
       "id": "R069",
       "role": "NAR",
       "path": "voices/NAR/R069_NAR.wav",
-      "state": "pending"
+      "state": "accepted",
+      "api_reported_cost_rub": "1.74"
     },
     {
       "id": "R070",
       "role": "BR",
       "path": "voices/BR/R070_BR.wav",
-      "state": "pending"
+      "state": "accepted",
+      "api_reported_cost_rub": "1.14"
     },
     {
       "id": "R071",
       "role": "SN",
       "path": "voices/SN/R071_SN.wav",
-      "state": "pending"
+      "state": "accepted",
+      "api_reported_cost_rub": "0.78"
     },
     {
       "id": "R072",
