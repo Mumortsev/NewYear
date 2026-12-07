@@ -1,14 +1,14 @@
 {
   "source_blob": "6b0256b7ef70be17ab6b5e96f24ec9fb073480a3",
   "total_replies": 135,
-  "ready_wav": 52,
+  "ready_wav": 57,
   "statuses": {
-    "ready": 51,
-    "accepted": 5,
-    "pending": 78,
+    "ready": 56,
+    "accepted": 3,
+    "pending": 75,
     "reused": 1
   },
-  "api_reported_new_cost_rub": "93.720",
+  "api_reported_new_cost_rub": "99.180",
   "new_budget_rub": "250",
   "progress": [
     {
@@ -615,8 +615,13 @@
       "id": "R051",
       "role": "FL",
       "path": "voices/FL/R051_FL.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "1.845"
+      "state": "ready",
+      "api_reported_cost_rub": "1.845",
+      "wav": {
+        "seconds": 15.2,
+        "clipping_samples": 0,
+        "sha256": "1fe33a65a5727a588c51ab13c80024b489f11b2585607a2befac55be1921b3c9"
+      }
     },
     {
       "id": "R052",
@@ -634,47 +639,70 @@
       "id": "R053",
       "role": "NAR",
       "path": "voices/NAR/R053_NAR.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "1.545"
+      "state": "ready",
+      "api_reported_cost_rub": "1.545",
+      "wav": {
+        "seconds": 8.84,
+        "clipping_samples": 0,
+        "sha256": "d1bd714cfd78f1820486bbb4bd17e52ec991a20654f6446c343ee0881d2c1ca4"
+      }
     },
     {
       "id": "R054",
       "role": "SN",
       "path": "voices/SN/R054_SN.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "1.815"
+      "state": "ready",
+      "api_reported_cost_rub": "1.815",
+      "wav": {
+        "seconds": 9.24,
+        "clipping_samples": 1,
+        "sha256": "2bd79db398464be2c3123338a358d095d3a647764e3df0a50f94d9152bee5ac5"
+      }
     },
     {
       "id": "R055",
       "role": "TR",
       "path": "voices/TR/R055_TR.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "0.795"
+      "state": "ready",
+      "api_reported_cost_rub": "0.795",
+      "wav": {
+        "seconds": 3.84,
+        "clipping_samples": 0,
+        "sha256": "d494583930479e3fc886ac9c686a4e727d944ba827760d31bfe074cbcaf6fb5f"
+      }
     },
     {
       "id": "R056",
       "role": "FL",
       "path": "voices/FL/R056_FL.wav",
-      "state": "accepted",
-      "api_reported_cost_rub": "0.9"
+      "state": "ready",
+      "api_reported_cost_rub": "0.9",
+      "wav": {
+        "seconds": 4.96,
+        "clipping_samples": 0,
+        "sha256": "231200cbbd766f5c05fb834774065fcc7506a02e736dd18cf11a1cfe6bdb7ad6"
+      }
     },
     {
       "id": "R057",
       "role": "NAR",
       "path": "voices/NAR/R057_NAR.wav",
-      "state": "pending"
+      "state": "accepted",
+      "api_reported_cost_rub": "1.575"
     },
     {
       "id": "R058",
       "role": "FL",
       "path": "voices/FL/R058_FL.wav",
-      "state": "pending"
+      "state": "accepted",
+      "api_reported_cost_rub": "1.365"
     },
     {
       "id": "R059",
       "role": "NAR",
       "path": "voices/NAR/R059_NAR.wav",
-      "state": "pending"
+      "state": "accepted",
+      "api_reported_cost_rub": "2.52"
     },
     {
       "id": "R060",
