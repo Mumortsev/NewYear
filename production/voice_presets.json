@@ -1,0 +1,22 @@
+{
+  "category": "STUDIO",
+  "audio_config": {
+    "audio_encoding": "WAV",
+    "sample_rate_hertz": 48000,
+    "speaking_emotion": "neutral"
+  },
+  "roles": {
+    "NAR": "ru-RU-Bogdan",
+    "SN": "ru-RU-Gordey",
+    "TR": "ru-RU-Efim",
+    "MT": "ru-RU-Arina",
+    "FL": "ru-RU-Milana",
+    "BR": "ru-RU-Tikhon",
+    "NT": "ru-RU-Danil",
+    "NY": "ru-RU-Svyatoslav"
+  },
+  "NY": {
+    "opening_direction": "{мальчик 8 лет, звонко, естественно, с радостью, любопытством и волнением, без писка и сюсюканья}",
+    "approved_take": "R114"
+  }
+}
