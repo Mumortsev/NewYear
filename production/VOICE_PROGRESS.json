@@ -1029,5 +1029,8 @@
       "path": "voices/NAR/R135_NAR.wav",
       "state": "pending"
     }
-  ]
+  ],
+  "run_state": "paused_by_owner",
+  "paused_at_utc": "2026-12-07T12:58:43.593992+00:00",
+  "resume_note": "Check existing accepted tasks before new synthesis. Keep R114 and all ready WAV unchanged."
 }
