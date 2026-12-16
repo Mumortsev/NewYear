@@ -1,0 +1,28 @@
+name: Fetch licensed background music
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/fetch_background_music.yml'
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and decode the three licensed instrumentals
+        run: |
+          command -v ffmpeg
+          command -v ffprobe
+          python3 scripts/background_music.py fetch
+      - name: Store only the public licensed music and its provenance
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add music/production/B02.mp3 music/production/B03.mp3 music/production/B04.mp3 music/production/SOURCES.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Add three licensed instrumental background tracks'
+          git push
