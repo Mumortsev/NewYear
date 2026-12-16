@@ -1,0 +1,41 @@
+name: Recover existing audio sources
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/recover_audio_sources.yml'
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recover immutable voice branch
+        run: |
+          git fetch --depth=1 origin daad524d90e2e1d895d411f3c37a990d846f9caf
+          git archive FETCH_HEAD voices production/VOICE_PROGRESS.json | tar -x
+          python3 - <<'PY'
+          import json,hashlib,pathlib
+          p=json.load(open('production/VOICE_PROGRESS.json'))
+          assert len(p['progress'])==135
+          for row in p['progress']:
+              f=pathlib.Path(row['path'])
+              assert hashlib.sha256(f.read_bytes()).hexdigest()==row['wav']['sha256'], f
+          print('135/135 source SHA256 checks passed')
+          PY
+      - name: Pack original sources only (no final performance)
+        run: |
+          mkdir -p recovered
+          cp -r voices music recovered/
+          cp production/VOICE_PROGRESS.json SCENARIO.md recovered/
+          cp -- *.mp3 recovered/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: newyear-existing-source-audio
+          path: recovered/
+          retention-days: 1
+          compression-level: 1
+          if-no-files-found: error
