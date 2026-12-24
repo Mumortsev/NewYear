@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "SCENARIO.md",
-  "source_blob": "6b0256b7ef70be17ab6b5e96f24ec9fb073480a3",
+  "source_blob": "51315d4f31dc64105805dc197d8ac36014b7eb03",
   "stress_format": "plus_before_stressed_vowel",
   "roles": {
     "NAR": {
@@ -61,12 +61,15 @@
       "count": 8
     },
     "NY": {
-      "name": "Новый год — мальчик",
-      "voice": "Святослав",
-      "catalog_id": "ru-RU-Svyatoslav",
+      "name": "Молодой Новый год — подросток",
+      "voice": null,
+      "catalog_id": null,
       "category": "STUDIO",
       "folder": "voices/NY/",
-      "count": 7
+      "count": 7,
+      "casting_status": "blocked_pending_demo_and_authorized_catalog",
+      "target_age": "13–15",
+      "max_new_cost_rub": 15
     }
   },
   "replies": [
@@ -1094,7 +1097,7 @@
       "text": "Вы пришли! Ура! Это я отправил золотые приглашения. Я — Новый год. Две тысячи двадцать седьмой!",
       "tts_text": "Вы пришли! Ура! Это я отпр+авил золотые приглаш+ения. Я — Новый год. Две т+ысячи дв+адцать седьм+ой!",
       "audio_path": "voices/NY/R114_NY.wav",
-      "status": "accepted_reuse_local"
+      "status": "pending_recast"
     },
     {
       "id": "R115",
@@ -1112,7 +1115,7 @@
       "text": "В ней должны быть мои дни. Но я ещё ни разу не был Новым годом. Я не знаю, что писать на первой странице. А если я что-нибудь перепутаю?",
       "tts_text": "В ней должны быть мои дни. Но я ещё ни разу не был Новым годом. Я не знаю, что писать на первой стран+ице. А если я что-нибудь переп+утаю?",
       "audio_path": "voices/NY/R116_NY.wav",
-      "status": "pending"
+      "status": "pending_recast"
     },
     {
       "id": "R117",
@@ -1128,9 +1131,9 @@
       "role": "NY",
       "direction": "заинтересованно",
       "text": "Значит, я могу оставить страницы пустыми до нужного дня?",
-      "tts_text": "Значит, я могу оставить стран+ицы пустыми до нужного дня?",
+      "tts_text": "Значит, я могу оставить стр+аницы пустыми до нужного дня?",
       "audio_path": "voices/NY/R118_NY.wav",
-      "status": "pending"
+      "status": "pending_recast"
     },
     {
       "id": "R119",
@@ -1155,9 +1158,9 @@
       "role": "NY",
       "direction": "с улыбкой",
       "text": "Последнее мне особенно нравится. А что бы наши гости хотели попробовать в новом году?",
-      "tts_text": "Последнее мне особенно нравится. А что бы наши гости хотели попробовать в новом году?",
+      "tts_text": "Последнее мне особенно нравится. А что бы наши гости хотели попр+обовать в новом году?",
       "audio_path": "voices/NY/R121_NY.wav",
-      "status": "pending"
+      "status": "pending_recast"
     },
     {
       "id": "R122",
@@ -1175,7 +1178,7 @@
       "text": "Я буду рад новым историям. И не нужно делать всё сразу. У нас будет целый год!",
       "tts_text": "Я буду рад новым историям. И не нужно делать всё сразу. У нас будет целый год!",
       "audio_path": "voices/NY/R123_NY.wav",
-      "status": "pending"
+      "status": "pending_recast"
     },
     {
       "id": "R124",
@@ -1211,7 +1214,7 @@
       "text": "Спасибо, что пришли ко мне сегодня. Давайте споём песню для уходящего и наступающего года! А когда в мире будет полночь, я отправлюсь в свой самый первый день.",
       "tts_text": "Спасибо, что пришли ко мне сегодня. Давайте споём песню для уход+ящего и наступ+ающего года! А когда в мире будет п+олночь, я отправл+юсь в свой самый первый день.",
       "audio_path": "voices/NY/R127_NY.wav",
-      "status": "pending"
+      "status": "pending_recast"
     },
     {
       "id": "R128",
@@ -1274,7 +1277,7 @@
       "text": "До встречи в новом году, друзья!",
       "tts_text": "До встречи в новом году, друзья!",
       "audio_path": "voices/NY/R134_NY.wav",
-      "status": "pending"
+      "status": "pending_recast"
     },
     {
       "id": "R135",
@@ -1285,5 +1288,26 @@
       "audio_path": "voices/NAR/R135_NAR.wav",
       "status": "pending"
     }
-  ]
+  ],
+  "revision": {
+    "date": "2026-12-24",
+    "scope": "NY_only",
+    "allowed_reply_ids": [
+      "R114",
+      "R116",
+      "R118",
+      "R121",
+      "R123",
+      "R127",
+      "R134"
+    ],
+    "budget_rub": 15,
+    "m04": {
+      "source_drive_id": "1J5aWdWSZ8LWrpvpAZmnb30YocxQyIygo",
+      "md5": "3f1461fce2daea655a449451f58ec66b",
+      "after": "R127",
+      "path": "songs/M04_final.wav",
+      "status": "source_metadata_verified_not_mixed"
+    }
+  }
 }
